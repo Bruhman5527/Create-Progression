@@ -1,0 +1,18 @@
+{
+    "type": "create:splashing",
+    "ingredients": [
+        {
+            "item": "minecraft:blackstone"
+        }
+    ],
+    "results": [
+        {
+            "count": 1,
+            "id": "minecraft:deepslate"
+        },
+        {
+            "chance": 0.35,
+            "id": "minecraft:coal"
+        }
+    ]
+}

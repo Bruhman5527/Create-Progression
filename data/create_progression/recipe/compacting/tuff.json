@@ -1,0 +1,20 @@
+{
+    "type":"create:compacting",
+    "ingredients": [
+        {"item": "minecraft:flint"},
+        {"item": "minecraft:flint"},
+        {"item": "minecraft:cobbled_deepslate"},
+        {
+            "type": "neoforge:single",
+            "fluid": "minecraft:lava",
+            "amount": 100
+        }       
+    ],
+    "results": [
+        {
+            "id": "minecraft:tuff",
+            "count": 1
+        }
+    ],
+    "heat_requirement": "none"
+}

@@ -1,0 +1,26 @@
+{
+    "type":"create:compacting",
+    "ingredients": [
+        {"item": "minecraft:flint"},
+        {"item": "minecraft:bone_meal"},
+        {"item": "minecraft:bone_meal"},
+        {"item": "minecraft:bone_meal"},
+        {
+            "type": "neoforge:single",
+            "fluid": "minecraft:lava",
+            "amount": 100
+        }       
+    ],
+    "results": [
+        {
+            "id": "minecraft:calcite",
+            "count": 1
+        },
+        {
+            "id": "minecraft:bone",
+            "count": 1,
+            "chance": 0.35
+        }
+    ],
+    "heat_requirement": "none"
+}

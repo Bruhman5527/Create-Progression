@@ -1,0 +1,26 @@
+{
+    "type":"create:mixing",
+    "ingredients": [ 
+        {"item": "minecraft:bone_meal"},
+        {"tag": "create:pulpifiable"},
+        {"tag": "create:pulpifiable"},
+        {"tag": "create:pulpifiable"},
+        {
+            "type": "neoforge:single",
+            "amount": 75,
+            "fluid": "minecraft:water"
+        }
+    ],
+    "results": [
+        {
+            "id": "minecraft:bone_meal",
+            "count": 1
+        },
+        {
+            "id": "minecraft:bone_meal",
+            "count": 1,
+            "chance": 0.55
+        }
+    ],
+    "heat_requirement": "none"
+}
