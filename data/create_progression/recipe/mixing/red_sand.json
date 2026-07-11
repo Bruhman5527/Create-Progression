@@ -1,0 +1,14 @@
+{
+    "type": "create:mixing",
+    "ingredients": [
+        {"item":"minecraft:sand"},
+        {"item":"create:cinder_flour"}
+    ],
+    "results": [
+        {
+            "id":"minecraft:red_sand",
+            "count": 1
+        }
+    ],
+    "heat_requirement": "none"
+}                                                                                                                                                                     
